@@ -1,4 +1,6 @@
 # bWAPP
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgituser84910%2FbWAPP.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fgituser84910%2FbWAPP?ref=badge_shield)
+
 
 This is just an instance of the OWASP [bWAPP project](http://www.itsecgames.com/)
 
@@ -19,3 +21,6 @@ bWAPP is for web application security-testing and educational purposes only.
 Have fun with this free and open source project!
 
 Cheers, *Malik Mesellem*
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fgituser84910%2FbWAPP.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fgituser84910%2FbWAPP?ref=badge_large)
